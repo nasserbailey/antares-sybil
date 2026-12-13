@@ -66,3 +66,4 @@ It loads as a VST plugin inside a compatible host, so your DAW handles audio rou
 Antares and Sybil are trademarks of their respective owners. Windows is a trademark of Microsoft Corporation. All other product names are acknowledged as the property of their holders.
 
 <!-- m:7f81845ff5 -->
+
